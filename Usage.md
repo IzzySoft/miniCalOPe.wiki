@@ -83,7 +83,7 @@ In the `doc/` subdirectory you can find a script named `epubmeta`, which extract
 #### Scan Script
 This can be found by the name `scan.php` within the installations main directory. When using multiple catalogs (with the advanced configuration), some precautions are necessary here as well – you find them exemplarily with the files `scan_de.php` and `scan_en.php` in the same place. Those are "wrappers" around `scan.php` – which they simply call after setting up the language to use.
 
-Before you run any scan script, make sure to check your [Konfiguration](./Configuration) – a.o. to define whether to automatically extract covers from `*.epub` files. Afterwards: You should be able to run the appropriate scan script from the command line (using PHP CLI) – it has not been tested using a browser.
+Before you run any scan script, make sure to check your [[Configuration]] – a.o. to define whether to automatically extract covers from `*.epub` files. Afterwards: You should be able to run the appropriate scan script from the command line (using PHP CLI) – it has not been tested using a browser.
 
 #### Merge-Mode
 With the original mode ('rebuild') there was no problem to identify things: the database was emptied, and everything inserted anew. But this way it often happened that IDs changed, when a new entry was added "before".
